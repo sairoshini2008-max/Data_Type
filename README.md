@@ -1,20 +1,12 @@
-# Data_Type
+# Program to illustrate type conversion functions
 
 a = 10
-print("Integer value:", a)
-print("Data type:", type(a))
+b = 25.5
+c = "100"
 
-# Character data type
-b = 'A'
-print("Character value:", b)
-print("Data type:", type(b))
-
-# Float data type
-c = 10.5
-print("Float value:", c)
-print("Data type:", type(c))
-
-# String data type
-d = "Python Programming"
-print("String value:", d)
-print("Data type:", type(d))
+print("Integer to Float:", float(a))
+print("Float to Integer:", int(b))
+print("Integer to String:", str(a))
+print("String to Integer:", int(c))
+print("Integer to Complex:", complex(a))
+print("Integer to Boolean:", bool(a))
